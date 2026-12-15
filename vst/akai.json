@@ -1,0 +1,5 @@
+{
+  "shortName": "Grit",
+  "knobs": [{"key": "fx", "label": "Effect"}, {"key": "mix", "label": "Mix"}, {"key": "output", "label": "Output"}],
+  "shiftKnobs": [{"key": "filt_cutoff", "label": "Cutoff"}, {"key": "crush_bits", "label": "Bits"}, {"key": "dust_noise", "label": "Dust"}]
+}
